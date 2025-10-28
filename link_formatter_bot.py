@@ -3,7 +3,8 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, ContextTypes, filters
 
 # === Replace with your bot token ===
-BOT_TOKEN = "7648679366:AAGgRvNRhhsuw-MP8z9E21uzDG5LYFWyYl8"
+import os
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 # ✅ Match both drop and claim links
 HOTLAB_PATTERN = re.compile(r'https://app\.hot-labs\.org/link\?(drop|claim)-([A-Za-z0-9]+)')
@@ -49,3 +50,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
